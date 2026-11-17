@@ -1,0 +1,990 @@
+{
+ "1_estimator": {
+  "anchor_date": "2026-11-14",
+  "anchor_cases": 11376,
+  "anchor_deaths": 5568,
+  "growth_terms": [
+   {
+    "window": 14,
+    "weight": 0.12,
+    "r_per_day": -0.0051234,
+    "weekly": 0.96477,
+    "contribution": -0.00061481
+   },
+   {
+    "window": 21,
+    "weight": 0.12,
+    "r_per_day": -0.010736,
+    "weekly": 0.9276,
+    "contribution": -0.001288323
+   },
+   {
+    "window": 28,
+    "weight": 0.12,
+    "r_per_day": -0.0083908,
+    "weekly": 0.94296,
+    "contribution": -0.001006896
+   },
+   {
+    "window": 35,
+    "weight": 0.16,
+    "r_per_day": -0.0047781,
+    "weekly": 0.96711,
+    "contribution": -0.000764494
+   },
+   {
+    "window": 42,
+    "weight": 0.16,
+    "r_per_day": -0.000856,
+    "weekly": 0.99403,
+    "contribution": -0.00013696
+   },
+   {
+    "window": 49,
+    "weight": 0.16,
+    "r_per_day": -0.0003884,
+    "weekly": 0.99728,
+    "contribution": -6.215e-05
+   },
+   {
+    "window": 56,
+    "weight": 0.16,
+    "r_per_day": 0.0017708,
+    "weekly": 1.01247,
+    "contribution": 0.000283331
+   }
+  ],
+  "r_fit": -0.003590302,
+  "r_fit_weekly": 0.97518,
+  "growth_persistence_weight": 0.55,
+  "r0": -0.001615636,
+  "r0_weekly": 0.98875,
+  "level_terms": [
+   {
+    "window": 7,
+    "raw_rate": 65.14286,
+    "recentre_factor": 0.994361,
+    "recentred": 64.77553,
+    "weight": 0.5,
+    "contribution": 32.38777
+   },
+   {
+    "window": 14,
+    "raw_rate": 64.92857,
+    "recentre_factor": 0.988754,
+    "recentred": 64.1984,
+    "weight": 0.3,
+    "contribution": 19.25952
+   },
+   {
+    "window": 21,
+    "raw_rate": 67.2381,
+    "recentre_factor": 0.983179,
+    "recentred": 66.10708,
+    "weight": 0.2,
+    "contribution": 13.22142
+   }
+  ],
+  "L0": 64.8687,
+  "L0_per_week": 454.081,
+  "L0_per_plus1_window": 518.95,
+  "death_level_terms": [
+   {
+    "window": 7,
+    "weight": 0.45,
+    "death_rate": 35.0,
+    "case_rate": 65.14286
+   },
+   {
+    "window": 14,
+    "weight": 0.35,
+    "death_rate": 33.21429,
+    "case_rate": 64.92857
+   },
+   {
+    "window": 21,
+    "weight": 0.2,
+    "death_rate": 34.61905,
+    "case_rate": 67.2381
+   }
+  ],
+  "D0_raw": 34.29881,
+  "L0_raw": 65.486905,
+  "rho_short": 0.523751,
+  "rho_long": 0.513418,
+  "rho_shrink_long": 0.15,
+  "rho": 0.522201,
+  "central_death_rate": 33.87449,
+  "central_deaths_per_week": 237.121
+ },
+ "2_central_path": {
+  "window_days": [
+   8,
+   7,
+   7,
+   7
+  ],
+  "deterministic_new_cases": [
+   515.39,
+   446.4,
+   442.84,
+   439.84
+  ],
+  "deterministic_new_deaths": [
+   269.14,
+   233.11,
+   231.25,
+   229.69
+  ],
+  "per_day_cases": [
+   64.4234,
+   63.7716,
+   63.2633,
+   62.8345
+  ],
+  "simulated_median_cases": [
+   516,
+   449,
+   446,
+   445
+  ],
+  "simulated_median_deaths": [
+   267,
+   232,
+   229,
+   227
+  ],
+  "simulated_median_cum_cases": [
+   11892,
+   12351,
+   12809,
+   13265
+  ],
+  "simulated_median_cum_deaths": [
+   5835,
+   6074,
+   6311,
+   6546
+  ]
+ },
+ "2_dependence": {
+  "spearman_new_cases": [
+   [
+    1.0,
+    0.4179,
+    0.4483,
+    0.4435
+   ],
+   [
+    0.4179,
+    1.0,
+    0.644,
+    0.6727
+   ],
+   [
+    0.4483,
+    0.644,
+    1.0,
+    0.7498
+   ],
+   [
+    0.4435,
+    0.6727,
+    0.7498,
+    1.0
+   ]
+  ],
+  "spearman_cases_deaths_within_window": [
+   0.8043,
+   0.8568,
+   0.88,
+   0.8892
+  ]
+ },
+ "3_widths": {
+  "new_cases": [
+   {
+    "lo90": 358,
+    "lo50": 445,
+    "median": 516,
+    "hi50": 599,
+    "hi90": 756,
+    "implied_logsd": 0.2272,
+    "ratio_lo": 0.694,
+    "ratio_hi": 1.465
+   },
+   {
+    "lo90": 270,
+    "lo50": 368,
+    "median": 449,
+    "hi50": 550,
+    "hi90": 758,
+    "implied_logsd": 0.3138,
+    "ratio_lo": 0.601,
+    "ratio_hi": 1.688
+   },
+   {
+    "lo90": 234,
+    "lo50": 348,
+    "median": 446,
+    "hi50": 574,
+    "hi90": 859,
+    "implied_logsd": 0.3953,
+    "ratio_lo": 0.525,
+    "ratio_hi": 1.926
+   },
+   {
+    "lo90": 205,
+    "lo50": 331,
+    "median": 445,
+    "hi50": 597,
+    "hi90": 964,
+    "implied_logsd": 0.4706,
+    "ratio_lo": 0.461,
+    "ratio_hi": 2.166
+   }
+  ],
+  "new_deaths": [
+   {
+    "lo90": 169,
+    "lo50": 223,
+    "median": 267,
+    "hi50": 320,
+    "hi90": 421,
+    "implied_logsd": 0.2775,
+    "ratio_lo": 0.633,
+    "ratio_hi": 1.577
+   },
+   {
+    "lo90": 127,
+    "lo50": 184,
+    "median": 232,
+    "hi50": 292,
+    "hi90": 418,
+    "implied_logsd": 0.3621,
+    "ratio_lo": 0.547,
+    "ratio_hi": 1.802
+   },
+   {
+    "lo90": 109,
+    "lo50": 172,
+    "median": 229,
+    "hi50": 304,
+    "hi90": 469,
+    "implied_logsd": 0.4436,
+    "ratio_lo": 0.476,
+    "ratio_hi": 2.048
+   },
+   {
+    "lo90": 94,
+    "lo50": 162,
+    "median": 227,
+    "hi50": 315,
+    "hi90": 525,
+    "implied_logsd": 0.5229,
+    "ratio_lo": 0.414,
+    "ratio_hi": 2.313
+   }
+  ],
+  "cum_cases": [
+   {
+    "lo90": 11734,
+    "lo50": 11821,
+    "median": 11892,
+    "hi50": 11975,
+    "hi90": 12132,
+    "implied_logsd": 0.0101,
+    "ratio_lo": 0.987,
+    "ratio_hi": 1.02
+   },
+   {
+    "lo90": 12052,
+    "lo50": 12218,
+    "median": 12351,
+    "hi50": 12510,
+    "hi90": 12811,
+    "implied_logsd": 0.0186,
+    "ratio_lo": 0.976,
+    "ratio_hi": 1.037
+   },
+   {
+    "lo90": 12325,
+    "lo50": 12593,
+    "median": 12809,
+    "hi50": 13070,
+    "hi90": 13588,
+    "implied_logsd": 0.0297,
+    "ratio_lo": 0.962,
+    "ratio_hi": 1.061
+   },
+   {
+    "lo90": 12561,
+    "lo50": 12950,
+    "median": 13265,
+    "hi50": 13654,
+    "hi90": 14479,
+    "implied_logsd": 0.0432,
+    "ratio_lo": 0.947,
+    "ratio_hi": 1.092
+   }
+  ],
+  "cum_deaths": [
+   {
+    "lo90": 5737,
+    "lo50": 5791,
+    "median": 5835,
+    "hi50": 5888,
+    "hi90": 5989,
+    "implied_logsd": 0.0131,
+    "ratio_lo": 0.983,
+    "ratio_hi": 1.026
+   },
+   {
+    "lo90": 5898,
+    "lo50": 5995,
+    "median": 6074,
+    "hi50": 6168,
+    "hi90": 6349,
+    "implied_logsd": 0.0224,
+    "ratio_lo": 0.971,
+    "ratio_hi": 1.045
+   },
+   {
+    "lo90": 6038,
+    "lo50": 6188,
+    "median": 6311,
+    "hi50": 6462,
+    "hi90": 6761,
+    "implied_logsd": 0.0344,
+    "ratio_lo": 0.957,
+    "ratio_hi": 1.071
+   },
+   {
+    "lo90": 6156,
+    "lo50": 6369,
+    "median": 6546,
+    "hi50": 6767,
+    "hi90": 7231,
+    "implied_logsd": 0.0489,
+    "ratio_lo": 0.94,
+    "ratio_hi": 1.105
+   }
+  ]
+ },
+ "4_probabilities": {
+  "p_plus4_week_below_plus2": 0.5138,
+  "p_all_four_below_anchor_week_rate": 0.2371,
+  "p_all_four_above_anchor_week_rate": 0.2216,
+  "p_plus4_weekly_cases_below_350": 0.2899,
+  "p_plus4_weekly_cases_above_550": 0.3114,
+  "p_cum_cases_cross_11500_by_plus1": 1.0,
+  "p_cum_cases_cross_12000_by_plus2": 0.9758,
+  "p_cum_cases_2026_12_06_above_12000": 0.999,
+  "p_cum_cases_2026_12_06_above_12500": 0.9642,
+  "p_cum_cases_2026_12_06_above_13000": 0.7121,
+  "p_cum_cases_2026_12_06_above_13500": 0.3329,
+  "p_cum_deaths_2026_12_06_above_6000": 0.9925,
+  "p_cum_deaths_2026_12_06_above_6250": 0.8828,
+  "p_cum_deaths_2026_12_06_above_6500": 0.5639,
+  "p_plus2_ratio_above_0_55": 0.3571,
+  "p_plus2_ratio_below_0_45": 0.1975,
+  "implied_median_window_ratio": [
+   0.5205,
+   0.5199,
+   0.5182,
+   0.5173
+  ],
+  "implied_cum_cfr_2026_12_06": 0.4937
+ },
+ "5_vs_previous_round": [
+  {
+   "metric": "cases",
+   "type": "cumulative",
+   "date": "2026-11-22",
+   "prev_median": 11910.0,
+   "now_median": 11892.0,
+   "ratio": 0.9985
+  },
+  {
+   "metric": "cases",
+   "type": "cumulative",
+   "date": "2026-11-29",
+   "prev_median": 12374.0,
+   "now_median": 12351.0,
+   "ratio": 0.9981
+  },
+  {
+   "metric": "cases",
+   "type": "cumulative",
+   "date": "2026-12-06",
+   "prev_median": 12834.0,
+   "now_median": 12809.0,
+   "ratio": 0.9981
+  },
+  {
+   "metric": "cases",
+   "type": "new",
+   "date": "2026-11-22",
+   "prev_median": 455.0,
+   "now_median": 516.0,
+   "ratio": 1.1341
+  },
+  {
+   "metric": "cases",
+   "type": "new",
+   "date": "2026-11-29",
+   "prev_median": 452.0,
+   "now_median": 449.0,
+   "ratio": 0.9934
+  },
+  {
+   "metric": "cases",
+   "type": "new",
+   "date": "2026-12-06",
+   "prev_median": 449.0,
+   "now_median": 446.0,
+   "ratio": 0.9933
+  },
+  {
+   "metric": "deaths",
+   "type": "cumulative",
+   "date": "2026-11-22",
+   "prev_median": 5808.0,
+   "now_median": 5835.0,
+   "ratio": 1.0046
+  },
+  {
+   "metric": "deaths",
+   "type": "cumulative",
+   "date": "2026-11-29",
+   "prev_median": 6035.0,
+   "now_median": 6074.0,
+   "ratio": 1.0065
+  },
+  {
+   "metric": "deaths",
+   "type": "cumulative",
+   "date": "2026-12-06",
+   "prev_median": 6259.0,
+   "now_median": 6311.0,
+   "ratio": 1.0083
+  },
+  {
+   "metric": "deaths",
+   "type": "new",
+   "date": "2026-11-22",
+   "prev_median": 222.0,
+   "now_median": 267.0,
+   "ratio": 1.2027
+  },
+  {
+   "metric": "deaths",
+   "type": "new",
+   "date": "2026-11-29",
+   "prev_median": 219.0,
+   "now_median": 232.0,
+   "ratio": 1.0594
+  },
+  {
+   "metric": "deaths",
+   "type": "new",
+   "date": "2026-12-06",
+   "prev_median": 216.0,
+   "now_median": 229.0,
+   "ratio": 1.0602
+  }
+ ],
+ "6_scenarios": {
+  "cases": [
+   {
+    "scenario": "+10%/week re-acceleration x1.1000",
+    "weekly_factor": 1.1,
+    "new_cases": [
+     577,
+     556,
+     611,
+     672
+    ],
+    "pctiles": [
+     69.6,
+     76.1,
+     79.9,
+     82.5
+    ],
+    "cum_cases_plus4": 13792,
+    "cum_pctile": 81.0
+   },
+   {
+    "scenario": "8-week weekly regression x1.0150",
+    "weekly_factor": 1.01505,
+    "new_cases": [
+     527,
+     468,
+     475,
+     482
+    ],
+    "pctiles": [
+     53.7,
+     55.4,
+     56.6,
+     57.4
+    ],
+    "cum_cases_plus4": 13327,
+    "cum_pctile": 54.9
+   },
+   {
+    "scenario": "56-day QP fit x1.0125",
+    "weekly_factor": 1.01247,
+    "new_cases": [
+     525,
+     465,
+     471,
+     477
+    ],
+    "pctiles": [
+     53.3,
+     54.8,
+     55.7,
+     56.4
+    ],
+    "cum_cases_plus4": 13314,
+    "cum_pctile": 53.8
+   },
+   {
+    "scenario": "7-week weekly regression x1.0001",
+    "weekly_factor": 1.00013,
+    "new_cases": [
+     518,
+     453,
+     453,
+     453
+    ],
+    "pctiles": [
+     50.5,
+     51.2,
+     51.7,
+     51.9
+    ],
+    "cum_cases_plus4": 13253,
+    "cum_pctile": 49.1
+   },
+   {
+    "scenario": "flat persistence (B1) x1.0000",
+    "weekly_factor": 1.0,
+    "new_cases": [
+     518,
+     453,
+     453,
+     453
+    ],
+    "pctiles": [
+     50.5,
+     50.9,
+     51.5,
+     51.7
+    ],
+    "cum_cases_plus4": 13253,
+    "cum_pctile": 49.1
+   },
+   {
+    "scenario": "42-day QP fit x0.9940",
+    "weekly_factor": 0.99403,
+    "new_cases": [
+     514,
+     447,
+     445,
+     442
+    ],
+    "pctiles": [
+     49.5,
+     49.4,
+     49.5,
+     49.4
+    ],
+    "cum_cases_plus4": 13224,
+    "cum_pctile": 46.7
+   },
+   {
+    "scenario": "anchor week at the shipped growth rate x0.9888",
+    "weekly_factor": 0.98875,
+    "new_cases": [
+     511,
+     442,
+     437,
+     432
+    ],
+    "pctiles": [
+     48.4,
+     47.9,
+     47.8,
+     47.5
+    ],
+    "cum_cases_plus4": 13199,
+    "cum_pctile": 44.7
+   },
+   {
+    "scenario": "12-week weekly regression x0.9865",
+    "weekly_factor": 0.9865,
+    "new_cases": [
+     510,
+     440,
+     434,
+     428
+    ],
+    "pctiles": [
+     47.7,
+     47.0,
+     47.0,
+     46.7
+    ],
+    "cum_cases_plus4": 13188,
+    "cum_pctile": 43.8
+   },
+   {
+    "scenario": "84-day QP fit x0.9857",
+    "weekly_factor": 0.98571,
+    "new_cases": [
+     509,
+     439,
+     433,
+     427
+    ],
+    "pctiles": [
+     47.7,
+     47.0,
+     46.5,
+     46.2
+    ],
+    "cum_cases_plus4": 13184,
+    "cum_pctile": 43.6
+   },
+   {
+    "scenario": "35-day QP fit x0.9671",
+    "weekly_factor": 0.96711,
+    "new_cases": [
+     498,
+     422,
+     408,
+     394
+    ],
+    "pctiles": [
+     43.8,
+     41.4,
+     40.0,
+     39.1
+    ],
+    "cum_cases_plus4": 13098,
+    "cum_pctile": 36.7
+   },
+   {
+    "scenario": "14-day QP fit x0.9648",
+    "weekly_factor": 0.96477,
+    "new_cases": [
+     497,
+     419,
+     405,
+     390
+    ],
+    "pctiles": [
+     43.0,
+     40.8,
+     39.3,
+     38.3
+    ],
+    "cum_cases_plus4": 13088,
+    "cum_pctile": 35.8
+   },
+   {
+    "scenario": "28-day QP fit x0.9430",
+    "weekly_factor": 0.94296,
+    "new_cases": [
+     484,
+     399,
+     377,
+     355
+    ],
+    "pctiles": [
+     38.7,
+     34.6,
+     32.1,
+     30.3
+    ],
+    "cum_cases_plus4": 12991,
+    "cum_pctile": 28.1
+   },
+   {
+    "scenario": "21-day QP fit x0.9276",
+    "weekly_factor": 0.9276,
+    "new_cases": [
+     475,
+     386,
+     358,
+     332
+    ],
+    "pctiles": [
+     35.5,
+     30.3,
+     27.3,
+     25.1
+    ],
+    "cum_cases_plus4": 12926,
+    "cum_pctile": 23.3
+   },
+   {
+    "scenario": "renewed -15%/week decline x0.8500",
+    "weekly_factor": 0.85,
+    "new_cases": [
+     430,
+     320,
+     272,
+     231
+    ],
+    "pctiles": [
+     20.2,
+     12.9,
+     9.7,
+     7.8
+    ],
+    "cum_cases_plus4": 12629,
+    "cum_pctile": 7.1
+   },
+   {
+    "scenario": "SHIPPED MEDIAN (level blend, not the anchor week)",
+    "weekly_factor": null,
+    "new_cases": [
+     516,
+     449,
+     446,
+     445
+    ],
+    "pctiles": [
+     50.0,
+     50.0,
+     50.0,
+     50.0
+    ],
+    "cum_cases_plus4": 13265,
+    "cum_pctile": 50.0
+   }
+  ],
+  "deaths": [
+   {
+    "assumed_ratio": "anchor week's own ratio 0.5373",
+    "value": 0.53728,
+    "new_deaths": [
+     277,
+     241,
+     240,
+     239
+    ],
+    "pctiles": [
+     55.8,
+     54.7,
+     54.2,
+     54.4
+    ]
+   },
+   {
+    "assumed_ratio": "14-day trailing ratio 0.5116",
+    "value": 0.51155,
+    "new_deaths": [
+     264,
+     230,
+     228,
+     228
+    ],
+    "pctiles": [
+     47.9,
+     48.9,
+     49.7,
+     50.2
+    ]
+   },
+   {
+    "assumed_ratio": "21-day trailing ratio 0.5149",
+    "value": 0.51487,
+    "new_deaths": [
+     266,
+     231,
+     230,
+     229
+    ],
+    "pctiles": [
+     49.1,
+     49.9,
+     50.1,
+     50.9
+    ]
+   },
+   {
+    "assumed_ratio": "28-day trailing ratio 0.5242",
+    "value": 0.52421,
+    "new_deaths": [
+     270,
+     235,
+     234,
+     233
+    ],
+    "pctiles": [
+     51.9,
+     51.9,
+     51.8,
+     52.3
+    ]
+   },
+   {
+    "assumed_ratio": "42-day trailing ratio (rho_long) 0.5134",
+    "value": 0.51342,
+    "new_deaths": [
+     265,
+     231,
+     229,
+     228
+    ],
+    "pctiles": [
+     48.5,
+     49.4,
+     49.7,
+     50.6
+    ]
+   },
+   {
+    "assumed_ratio": "56-day trailing ratio 0.5046",
+    "value": 0.50459,
+    "new_deaths": [
+     260,
+     227,
+     225,
+     225
+    ],
+    "pctiles": [
+     46.3,
+     47.3,
+     48.4,
+     49.1
+    ]
+   },
+   {
+    "assumed_ratio": "SHIPPED rho 0.5222",
+    "value": 0.5222,
+    "new_deaths": [
+     269,
+     234,
+     233,
+     232
+    ],
+    "pctiles": [
+     51.4,
+     51.4,
+     51.3,
+     52.0
+    ]
+   },
+   {
+    "assumed_ratio": "previous round's shipped rho 0.4925",
+    "value": 0.49249,
+    "new_deaths": [
+     254,
+     221,
+     220,
+     219
+    ],
+    "pctiles": [
+     42.8,
+     44.8,
+     45.8,
+     47.3
+    ]
+   },
+   {
+    "assumed_ratio": "cumulative reported CFR 0.4895",
+    "value": 0.48945,
+    "new_deaths": [
+     253,
+     220,
+     218,
+     218
+    ],
+    "pctiles": [
+     41.6,
+     43.7,
+     45.4,
+     46.5
+    ]
+   },
+   {
+    "assumed_ratio": "mean of the last 13 weekly ratios 0.5038",
+    "value": 0.5038,
+    "new_deaths": [
+     260,
+     226,
+     225,
+     224
+    ],
+    "pctiles": [
+     45.7,
+     47.3,
+     47.9,
+     49.1
+    ]
+   }
+  ]
+ },
+ "7_level_sensitivity": [
+  {
+   "level_set": "7-day only",
+   "L0": 64.7755,
+   "new_cases": [
+    514,
+    449,
+    447,
+    444
+   ],
+   "cum_cases_plus4": 13261
+  },
+  {
+   "level_set": "shipped {7:.50,14:.30,21:.20}",
+   "L0": 64.8687,
+   "new_cases": [
+    515,
+    450,
+    448,
+    444
+   ],
+   "cum_cases_plus4": 13264
+  },
+  {
+   "level_set": "previous round {7:.35,14:.30,21:.20,28:.15}",
+   "L0": 65.2133,
+   "new_cases": [
+    518,
+    452,
+    450,
+    447
+   ],
+   "cum_cases_plus4": 13274
+  },
+  {
+   "level_set": "flat equal {7,14,21,28}",
+   "L0": 65.5384,
+   "new_cases": [
+    521,
+    455,
+    452,
+    449
+   ],
+   "cum_cases_plus4": 13284
+  },
+  {
+   "level_set": "14-day only",
+   "L0": 64.1984,
+   "new_cases": [
+    510,
+    445,
+    443,
+    440
+   ],
+   "cum_cases_plus4": 13246
+  }
+ ]
+}
